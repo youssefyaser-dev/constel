@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Constel · dependency graph explorer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+<main class="shell">
+  <header class="top">
+    <div class="brand"><span class="logo"></span><div><h1>Constel</h1><p>Dependency graph explorer</p></div></div>
+    <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" placeholder="Find a module" autocomplete="off"></label>
+    <button id="theme" class="icon" aria-label="Toggle theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button>
+  </header>
+  <section class="stage">
+    <div class="canvas-card"><canvas id="c"></canvas><div class="hint">Drag to move · double click to pin</div></div>
+    <aside class="panel">
+      <div class="card"><h2>Overview</h2>
+        <div class="stats"><div><b id="sN">0</b><span>modules</span></div><div><b id="sE">0</b><span>links</span></div><div><b id="sC">0</b><span>islands</span></div></div></div>
+      <div class="card"><h2>Groups</h2><div id="legend" class="legend"></div></div>
+      <div class="card" id="detail"><h2>Selection</h2><p class="muted">Hover a module to see what it connects to.</p></div>
+    </aside>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
